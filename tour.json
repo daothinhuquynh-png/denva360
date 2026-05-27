@@ -1,0 +1,64 @@
+{
+  "title": "Đền Và",
+  "subtitle": "Đông Cung — thờ Tản Viên Sơn Thánh · Trung Hưng, Sơn Tây, Hà Nội",
+  "first": "p1",
+  "order": ["p1", "p2", "p3", "p4", "p5", "p6", "p7"],
+  "names": {
+    "p1": "Lối vào",
+    "p2": "Cổng chính",
+    "p3": "Tam quan",
+    "p4": "Sân đền",
+    "p5": "Cung cấm",
+    "p6": "Lầu chuông",
+    "p7": "Nhà khách"
+  },
+  "scenes": {
+    "p1": {
+      "panorama": "panos/01.jpg", "haov": 120, "vaov": 90,
+      "hotSpots": [
+        { "id": "n", "type": "scene", "sceneId": "p2", "yaw": 0, "pitch": -14 }
+      ]
+    },
+    "p2": {
+      "panorama": "panos/02.jpg", "haov": 120, "vaov": 90,
+      "hotSpots": [
+        { "id": "n", "type": "scene", "sceneId": "p3", "yaw": 0, "pitch": -14 },
+        { "id": "b", "type": "scene", "sceneId": "p1", "yaw": -48, "pitch": -14 }
+      ]
+    },
+    "p3": {
+      "panorama": "panos/03.jpg", "haov": 120, "vaov": 90,
+      "hotSpots": [
+        { "id": "n", "type": "scene", "sceneId": "p4", "yaw": 0, "pitch": -14 },
+        { "id": "b", "type": "scene", "sceneId": "p2", "yaw": -48, "pitch": -14 }
+      ]
+    },
+    "p4": {
+      "panorama": "panos/04.jpg", "haov": 120, "vaov": 90,
+      "hotSpots": [
+        { "id": "n", "type": "scene", "sceneId": "p5", "yaw": 0, "pitch": -14 },
+        { "id": "b", "type": "scene", "sceneId": "p3", "yaw": -52, "pitch": -14 },
+        { "id": "r", "type": "scene", "sceneId": "p6", "yaw": 52, "pitch": -14 },
+        { "id": "d", "type": "scene", "sceneId": "p7", "yaw": 28, "pitch": -14 }
+      ]
+    },
+    "p5": {
+      "panorama": "panos/05.jpg", "haov": 120, "vaov": 90,
+      "hotSpots": [
+        { "id": "b", "type": "scene", "sceneId": "p4", "yaw": 0, "pitch": -14 }
+      ]
+    },
+    "p6": {
+      "panorama": "panos/06.jpg", "haov": 120, "vaov": 98,
+      "hotSpots": [
+        { "id": "b", "type": "scene", "sceneId": "p4", "yaw": -52, "pitch": -14 }
+      ]
+    },
+    "p7": {
+      "panorama": "panos/07.jpg", "haov": 120, "vaov": 68,
+      "hotSpots": [
+        { "id": "b", "type": "scene", "sceneId": "p4", "yaw": -52, "pitch": -10 }
+      ]
+    }
+  }
+}
